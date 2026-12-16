@@ -37,10 +37,10 @@ Thay vì phải chuyển qua lại giữa nhiều phần mềm nặng nề (vẽ
   <img src="./images/phac-thao.png" alt="Bàn Phác thảo CAD trên Mochi3D" width="92%">
 </p>
 
-- **Vẽ phác thảo 2D / 3D trực quan:** Đường thẳng (có tia nét đứt gióng song song trục), cung tròn, tròn, chữ nhật, đa giác, spline, chữ 3D tiếng Việt có dấu — gõ trực tiếp kích thước (ví dụ `40;20` + `Enter`).
-- **Ràng buộc hình học thông minh:** Ngang, dọc, song song, vuông góc, tiếp tuyến, đồng tâm, bằng nhau, đối xứng — nét đủ ràng buộc tự chuyển xanh lá.
-- **Thao tác kéo đẩy 3D trực tiếp:** Đùn / Đẩy kéo bằng mũi tên 3D hai chiều, **Offset** mũi tên 2 chiều ngay trên cạnh, Bo tròn / Vát cạnh (`F`), Vỏ rỗng (`H`), Xoay trục, Follow Me, **Loft đa tiết diện** (hỗ trợ 25+ tiết diện có lịch sử liên kết tự cập nhật).
-- **Gộp · Trừ · Giao khối & liên thông bàn Đất nặn:** Dựng xong phần khung kỹ thuật có thể chuyển thẳng sang bàn Đất nặn để điêu khắc thêm chi tiết hữu cơ.
+- **Vẽ phác thảo 2D / 3D trực quan:** Đường thẳng (có tia nét đứt gióng song song trục), cung tròn, tròn, chữ nhật, đa giác, spline, chữ 3D tiếng Việt có dấu — gõ trực tiếp kích thước (ví dụ `40;20` + `Enter`); **hút dính 2 chiều 2D ↔ 3D** khi vẽ và di chuyển.
+- **Ràng buộc hình học thông minh:** Ngang, dọc, song song, vuông góc, tiếp tuyến, đồng tâm, bằng nhau, đối xứng — nét đủ ràng buộc tự chuyển xanh lá; **Di chuyển + Chép** giữ nguyên bản gốc kèm ràng buộc và tạo bản sao tự do.
+- **Thao tác kéo đẩy 3D trực tiếp:** Đùn / Đẩy kéo bằng mũi tên 3D hai chiều, **Offset** mũi tên 2 chiều ngay trên cạnh, Bo tròn / Vát cạnh (`F`), Vỏ rỗng (`H`), Xoay trục, Follow Me, **Loft đa tiết diện** (hỗ trợ 25+ tiết diện mượt không vân dọc, có lịch sử liên kết tự cập nhật).
+- **Quản lý cảnh gọn gàng & liên thông 3 bàn:** Chế độ **Cô lập** cho cả khối lẫn phác thảo 2D/3D, xoay camera quanh đúng đối tượng/nhóm đang chọn, xuất nhanh cả cụm đã quét (`Ctrl+E`), chuyển thẳng khối CAD sang bàn Đất nặn để điêu khắc tiếp.
 
 ---
 
@@ -50,8 +50,8 @@ Thay vì phải chuyển qua lại giữa nhiều phần mềm nặng nề (vẽ
   <img src="./images/dat-nan.png" alt="Bàn Đất nặn trên Mochi3D" width="92%">
 </p>
 
-- **Bộ cọ tinh gọn, dễ làm quen:** 12 cọ tinh hoa trên thanh ngang (*Cọ, Đất sét, Đắp khối, Kéo, Móc kéo, Làm phẳng, Đánh bóng, Rãnh Dam, Nhéo, Bơm phồng, Làm mịn, Vuốt góc*) cùng 14 cọ chuyên sâu mở rộng — thao tác quen thuộc theo phong cách Nomad Sculpt.
-- **Lưới động thông minh & hiệu năng cao:** Tự chia mịn lưới ngay dưới đầu cọ ở vùng cần chi tiết, mẫu nhiều triệu tam giác vẫn xoay và nặn mượt.
+- **Bộ cọ tinh gọn, đắp mượt qua góc:** 12 cọ tinh hoa trên thanh ngang (*Cọ, Đất sét, Đắp khối, Kéo, Móc kéo, Làm phẳng, Đánh bóng, Rãnh Dam, Nhéo, Bơm phồng, Làm mịn, Vuốt góc*) cùng 14 cọ chuyên sâu mở rộng — nhóm cọ đắp bám đều cả đỉnh góc lồi và hạn chế dồn dấu khi khắc rãnh.
+- **Lưới động thông minh & hiệu năng cao:** Tự chia mịn lưới ngay dưới đầu cọ ở vùng cần chi tiết, mẫu nhiều triệu tam giác vẫn xoay quanh đúng vùng chọn và nặn mượt.
 - **Hỗ trợ tạo dáng nhanh:** Đối xứng trục, mặt nạ khoá vùng, lớp nặn (Layer), uốn cong, kéo theo đường nét và gộp liền lưới (Voxel Remesh).
 
 ---
@@ -70,7 +70,7 @@ Thay vì phải chuyển qua lại giữa nhiều phần mềm nặng nề (vẽ
 - **Tính sẵn định lượng vật liệu:** Tự động ước tính chính xác thể tích **silicon cần pha (ml, gam phần A + B)** và **lượng nhựa in (gam)** trước khi bấm in.
 - **Bộ Plugin Lắp ghép chuyên cho in 3D:**
   - ✂️ **Cắt + chốt tự động:** Chia mẫu lớn thành từng mảnh vừa bàn in, tự cắm chốt định vị ráp khít.
-  - 🎨 **Tách màu:** Tô trực tiếp lên tượng để tách thành các mảng màu in riêng (hoặc xuất `3MF` nhiều màu).
+  - 🎨 **Tách màu nâng cao:** Nhập trực tiếp mẫu có màu (`3MF` Bambu/Orca, `GLB / glTF`, `OBJ + MTL`), hiển thị sắc nét từng tam giác không pha biên; **xem trước mảng liền & vùng tô theo bán kính `mm`**, tô chi tiết từng tam giác, tách riêng từng mảng giữ nguyên mẫu gốc.
   - 🔗 **Khớp động (Print-in-Place):** Tạo khớp cử động in liền kiểu rồng flexi, khoen móc khoá.
 
 ---
@@ -97,8 +97,8 @@ Thay vì phải chuyển qua lại giữa nhiều phần mềm nặng nề (vẽ
 
 | Hạng mục | Chi tiết |
 | :--- | :--- |
-| **Nhập file (Import)** | `STL`, `OBJ`, `PLY`, `3MF`, `STEP / STP`, `DXF`, dự án `.mc3d` |
-| **Xuất file (Export)** | `STL` (kín nước), `3MF` (hỗ trợ nhiều màu), `STEP` (CAD), `DXF` (2D) |
+| **Nhập file (Import)** | `STL`, `OBJ` (+`MTL`), `PLY`, `3MF` (kèm màu), `GLB / glTF`, `STEP / STP`, `DXF`, dự án `.mc3d` |
+| **Xuất file (Export)** | `STL` (kín nước), `3MF` (hỗ trợ nhiều màu), `OBJ`, `PLY`, `STEP` (CAD), `DXF` (2D) — hỗ trợ xuất nhóm `Ctrl+E` |
 | **Hệ điều hành** | Windows 10 / Windows 11 (64-bit) |
 | **Cấu hình khuyến nghị** | RAM 8 GB trở lên (có GPU rời sẽ mượt hơn với mẫu nhiều triệu tam giác) |
 | **Bản quyền** | **Dùng thử đủ tính năng 15 ngày miễn phí** · Gói từ `35.000 đ/tháng` ([Xem bảng giá](https://mochi3d.com/mua-key.php)) |
@@ -116,8 +116,8 @@ Thay vì phải chuyển qua lại giữa nhiều phần mềm nặng nề (vẽ
 
 **Mochi3D** is an all-in-one 3D modeling, sculpting, AI mesh-repair, and silicone mold-making desktop app for Windows (64-bit, ~22 MB), built for 3D printing makers, CNC workshops, and mold creators.
 
-- **Parametric CAD Workbench (OpenCascade):** 2D/3D sketching with geometric constraints, 3D push/pull & 2-way offset handles, fillet/chamfer, shell, revolve, sweep, multi-section loft (25+ profiles with live history), and **STEP / DXF** export.
-- **Digital Sculpting Workbench:** 12 core brushes (26 total), dynamic tessellation under the brush, symmetry, masking, layers, voxel remesh — smooth on multi-million-triangle meshes.
-- **Assembly & 4-Step Silicone Mold Workbench:** 6 mold systems (including 2–10 piece jacket molds with auto keys, sprues & vents), **built-in silicone (ml / g A+B) & filament calculators**, plus **Split + Auto-Pins**, **Color Separation (3MF)**, and **Print-in-Place Flexi Joints**.
+- **Parametric CAD Workbench (OpenCascade):** 2D/3D sketching with geometric constraints & 2D↔3D snapping, 3D push/pull & 2-way offset handles, fillet/chamfer, shell, revolve, sweep, smooth multi-section loft (25+ profiles with live history), isolate mode, and **STEP / DXF** export.
+- **Digital Sculpting Workbench:** 12 core brushes (26 total) tuned for smooth corner buildup and crease control, dynamic tessellation under the brush, symmetry, masking, layers, voxel remesh, selection-centered orbit across all 3 workbenches.
+- **Assembly & 4-Step Silicone Mold Workbench:** Color model import (`3MF` Bambu/Orca palettes, `GLB / glTF`, `OBJ + MTL`), crisp per-triangle **Color Separation** with live hover preview & `mm`-radius smart paint, `Ctrl+E` multi-object group export, 6 silicone mold systems with **built-in silicone (ml / g A+B) & filament calculators**, **Split + Auto-Pins**, and **Print-in-Place Flexi Joints**.
 - **1-Click AI Mesh Repair:** Automatically inspects and fixes open holes, non-manifold edges, and flipped normals from AI generators (Meshy, Tripo, Hunyuan) for watertight 3D printing.
 - **Download & Free 15-Day Trial:** [https://mochi3d.com](https://mochi3d.com)
